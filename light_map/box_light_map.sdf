@@ -1,0 +1,93 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="box_light_map">
+    <scene>
+      <grid>false</grid>
+      <background>0 0 0</background>
+      <ambient>0 0 0</ambient>
+    </scene>
+    <light type="point" name="pt">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 8.5 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>100</range>
+        <constant>0.0</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <intensity>0.4</intensity>
+      <visualize>false</visualize>
+    </light>
+    <model name="enclosure">
+      <static>true</static>
+      <pose>0 0 5.0 0 0 3.14</pose>
+      <link name="box_link">
+        <!-- <collision name="box_collision"> -->
+        <!--   <geometry> -->
+        <!--     <mesh> -->
+        <!--       <uri>file://box_light_map.glb</uri> -->
+        <!--     </mesh> -->
+        <!--   </geometry> -->
+        <!-- </collision> -->
+
+        <visual name="box_visual">
+          <geometry>
+            <mesh>
+              <uri>file://box_light_map.gltf</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1.0 1.0 1.0 0.8</diffuse>
+            <pbr>
+              <metal>
+                <!-- <metalness>1</metalness> -->
+                <!-- <roughness>0.1</roughness> -->
+                <albedo_map>materials/textures/wall_albedo.png</albedo_map>
+                <!-- <emissive_map>materials/textures/wall.png</emissive_map> -->
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="sphere">
+      <pose>0 1.5 0.5 0 0 0</pose>
+      <link name="sphere_link">
+        <inertial>
+          <inertia>
+            <ixx>3</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>3</iyy>
+            <iyz>0</iyz>
+            <izz>3</izz>
+          </inertia>
+          <mass>3.0</mass>
+        </inertial>
+        <collision name="sphere_collision">
+          <geometry>
+            <sphere>
+              <radius>0.5</radius>
+            </sphere>
+          </geometry>
+        </collision>
+
+        <visual name="sphere_visual">
+          <geometry>
+            <sphere>
+              <radius>0.5</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>0 0 1 1</ambient>
+            <diffuse>0 0 1 1</diffuse>
+            <specular>0 0 1 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
+

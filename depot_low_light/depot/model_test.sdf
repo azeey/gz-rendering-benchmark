@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+    <model name="Depot">
+        <static>false</static>
+        <link name="main">
+            <visual name="ROOF_visual">
+                <geometry>
+                    <mesh>
+                        <scale>0.6 0.6 0.6</scale>
+                        <uri>meshes/Depot.dae</uri>
+                        <submesh>
+                            <name>ROOF</name>
+                            <center>false</center>
+                        </submesh>
+                    </mesh>
+                </geometry>
+                <material>
+                    <diffuse>1.0 1.0 1.0</diffuse>
+                    <specular>1.0 1.0 1.0</specular>
+                    <pbr>
+                        <metal>
+                            <albedo_map>materials/textures/ROOF_Albedo.png</albedo_map>
+                            <normal_map>materials/textures/ROOF_Normal.png</normal_map>
+                            <metalness_map>materials/textures/ROOF_Metalness.png</metalness_map>
+                            <roughness_map>materials/textures/ROOF_Roughness.png</roughness_map>
+                        </metal>
+                    </pbr>
+                    <!-- fallback to script if no PBR support-->
+                    <script>
+                        <uri>materials/scripts/</uri>
+                        <uri>materials/textures/</uri>
+                        <name>UrbanTile/ROOF_Diffuse</name>
+                    </script>
+                </material>
+            </visual>
+            <visual name="BOXSET_visual">
+                <geometry>
+                    <mesh>
+                        <scale>0.6 0.6 0.6</scale>
+                        <uri>meshes/Depot.dae</uri>
+                        <submesh>
+                            <name>BOXSET</name>
+                            <center>false</center>
+                        </submesh>
+                    </mesh>
+                </geometry>
+                <material>
+                    <diffuse>1.0 1.0 1.0</diffuse>
+                    <specular>1.0 1.0 1.0</specular>
+                    <pbr>
+                        <metal>
+                            <albedo_map>materials/textures/BOXSET_Albedo.png</albedo_map>
+                            <normal_map>materials/textures/BOXSET_Normal.png</normal_map>
+                            <metalness_map>materials/textures/BOXSET_Metalness.png</metalness_map>
+                            <roughness_map>materials/textures/BOXSET_Roughness.png</roughness_map>
+                        </metal>
+                    </pbr>
+                    <!-- fallback to script if no PBR support-->
+                    <script>
+                        <uri>materials/scripts/</uri>
+                        <uri>materials/textures/</uri>
+                        <name>UrbanTile/BOXSET_Diffuse</name>
+                    </script>
+                </material>
+            </visual>
+            <visual name="FLOOR_visual">
+                <geometry>
+                    <mesh>
+                        <scale>0.6 0.6 0.6</scale>
+                        <uri>meshes/Depot.dae</uri>
+                        <submesh>
+                            <name>FLOOR</name>
+                            <center>false</center>
+                        </submesh>
+                    </mesh>
+                </geometry>
+                <material>
+                    <diffuse>1.0 1.0 1.0</diffuse>
+                    <specular>1.0 1.0 1.0</specular>
+                    <pbr>
+                        <metal>
+                            <albedo_map>materials/textures/FLOOR_Albedo.png</albedo_map>
+                            <normal_map>materials/textures/FLOOR_Normal.png</normal_map>
+                            <metalness_map>materials/textures/FLOOR_Metalness.png</metalness_map>
+                            <roughness_map>materials/textures/FLOOR_Roughness.png</roughness_map>
+                        </metal>
+                    </pbr>
+                    <!-- fallback to script if no PBR support-->
+                    <script>
+                        <uri>materials/scripts/</uri>
+                        <uri>materials/textures/</uri>
+                        <name>UrbanTile/FLOOR_Diffuse</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+    </model>
+</sdf>

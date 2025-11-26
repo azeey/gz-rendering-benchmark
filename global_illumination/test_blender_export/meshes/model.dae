@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.2.5 LTS commit date:2024-12-16, commit time:19:54, hash:27be13ad2d5a</authoring_tool>
+    </contributor>
+    <created>2025-01-06T15:24:44</created>
+    <modified>2025-01-06T15:24:44</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_cameras>
+    <camera id="camera_001-camera" name="camera">
+      <optics>
+        <technique_common>
+          <perspective>
+            <xfov sid="xfov">73.72943</xfov>
+            <aspect_ratio>1.777778</aspect_ratio>
+            <znear sid="znear">0.1</znear>
+            <zfar sid="zfar">100</zfar>
+          </perspective>
+        </technique_common>
+      </optics>
+      <extra>
+        <technique profile="blender">
+          <shiftx sid="shiftx" type="float">0</shiftx>
+          <shifty sid="shifty" type="float">0</shifty>
+          <dof_distance sid="dof_distance" type="float">0</dof_distance>
+        </technique>
+      </extra>
+    </camera>
+  </library_cameras>
+  <library_lights>
+    <light id="Point-light" name="Point">
+      <technique_common>
+        <point>
+          <color sid="color">327 327 327</color>
+          <constant_attenuation>1</constant_attenuation>
+          <linear_attenuation>0</linear_attenuation>
+          <quadratic_attenuation>0</quadratic_attenuation>
+        </point>
+      </technique_common>
+      <extra>
+        <technique profile="blender">
+          <type sid="type" type="int">0</type>
+          <flag sid="flag" type="int">0</flag>
+          <mode sid="mode" type="int">2097153</mode>
+          <red sid="red" type="float">1</red>
+          <green sid="green" type="float">1</green>
+          <blue sid="blue" type="float">1</blue>
+          <shadow_r sid="blender_shadow_r" type="float">0</shadow_r>
+          <shadow_g sid="blender_shadow_g" type="float">0</shadow_g>
+          <shadow_b sid="blender_shadow_b" type="float">0</shadow_b>
+          <energy sid="blender_energy" type="float">327</energy>
+          <spotsize sid="spotsize" type="float">45</spotsize>
+          <spotblend sid="spotblend" type="float">0.15</spotblend>
+          <clipsta sid="clipsta" type="float">0.04999995</clipsta>
+          <clipend sid="clipend" type="float">40</clipend>
+          <bias sid="bias" type="float">1</bias>
+          <radius sid="radius" type="float">0.000999987</radius>
+          <area_shape sid="area_shape" type="int">0</area_shape>
+          <area_size sid="area_size" type="float">0.25</area_size>
+          <area_sizey sid="area_sizey" type="float">0.25</area_sizey>
+          <area_sizez sid="area_sizez" type="float">0.25</area_sizez>
+        </technique>
+      </extra>
+    </light>
+  </library_lights>
+  <library_effects>
+    <effect id="Material_001-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 0.007390182 0 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_004-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0 1 0 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.8 0.8 0.8 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_005-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 1 0 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_002-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.8000075 0.006458152 0.6946903 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_003-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0 0 1 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_008-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.8 0.8 0.8 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="Material_001-material" name="Material.001">
+      <instance_effect url="#Material_001-effect"/>
+    </material>
+    <material id="Material_004-material" name="Material.004">
+      <instance_effect url="#Material_004-effect"/>
+    </material>
+    <material id="Material-material" name="Material">
+      <instance_effect url="#Material-effect"/>
+    </material>
+    <material id="Material_005-material" name="Material.005">
+      <instance_effect url="#Material_005-effect"/>
+    </material>
+    <material id="Material_002-material" name="Material.002">
+      <instance_effect url="#Material_002-effect"/>
+    </material>
+    <material id="Material_003-material" name="Material.003">
+      <instance_effect url="#Material_003-effect"/>
+    </material>
+    <material id="Material_008-material" name="Material.008">
+      <instance_effect url="#Material_008-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="geometry_010-mesh" name="geometry.010">
+      <mesh>
+        <source id="geometry_010-mesh-positions">
+          <float_array id="geometry_010-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_010-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_010-mesh-normals">
+          <float_array id="geometry_010-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_010-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_010-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_010-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_001-material" count="12">
+          <input semantic="VERTEX" source="#geometry_010-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_010-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_009-mesh" name="geometry.009">
+      <mesh>
+        <source id="geometry_009-mesh-positions">
+          <float_array id="geometry_009-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_009-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_009-mesh-normals">
+          <float_array id="geometry_009-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_009-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_009-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_009-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_004-material" count="12">
+          <input semantic="VERTEX" source="#geometry_009-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_009-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_008-mesh" name="geometry.008">
+      <mesh>
+        <source id="geometry_008-mesh-positions">
+          <float_array id="geometry_008-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_008-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_008-mesh-normals">
+          <float_array id="geometry_008-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_008-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_008-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_008-mesh-positions"/>
+        </vertices>
+        <triangles material="Material-material" count="12">
+          <input semantic="VERTEX" source="#geometry_008-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_008-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_007-mesh" name="geometry.007">
+      <mesh>
+        <source id="geometry_007-mesh-positions">
+          <float_array id="geometry_007-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_007-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_007-mesh-normals">
+          <float_array id="geometry_007-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_007-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_007-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_007-mesh-positions"/>
+        </vertices>
+        <triangles material="Material-material" count="12">
+          <input semantic="VERTEX" source="#geometry_007-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_007-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_006-mesh" name="geometry.006">
+      <mesh>
+        <source id="geometry_006-mesh-positions">
+          <float_array id="geometry_006-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_006-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_006-mesh-normals">
+          <float_array id="geometry_006-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_006-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_006-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_006-mesh-positions"/>
+        </vertices>
+        <triangles count="12">
+          <input semantic="VERTEX" source="#geometry_006-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_006-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_005-mesh" name="geometry.005">
+      <mesh>
+        <source id="geometry_005-mesh-positions">
+          <float_array id="geometry_005-mesh-positions-array" count="24">0.5 -5.131976 -2.05052 -0.5 -5.131976 -2.05052 -0.5 -6.022814 -2.504841 0.5 -6.022814 -2.504841 -0.5 -5.568493 -3.395679 -0.5 -4.677655 -2.941358 0.5 -4.677655 -2.941358 0.5 -5.568493 -3.395679</float_array>
+          <technique_common>
+            <accessor source="#geometry_005-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_005-mesh-normals">
+          <float_array id="geometry_005-mesh-normals-array" count="36">0 -0.4543209 0.8908382 0 0.4543209 -0.8908382 0 0.8908382 0.4543209 0 -0.8908382 -0.4543209 1 0 0 -1 0 0 0 -0.4543209 0.8908382 0 0.4543209 -0.8908382 0 0.8908382 0.4543209 0 -0.8908382 -0.4543209 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry_005-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_005-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_005-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_001-material" count="12">
+          <input semantic="VERTEX" source="#geometry_005-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_005-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_004-mesh" name="geometry.004">
+      <mesh>
+        <source id="geometry_004-mesh-positions">
+          <float_array id="geometry_004-mesh-positions-array" count="246">0 0 -0.5 0.07653665 0 -0.4847759 0.06191945 0.04498708 -0.4847759 0.02365112 0.07279068 -0.4847759 -0.02365112 0.07279068 -0.4847759 -0.06191945 0.04498708 -0.4847759 -0.07653665 0 -0.4847759 -0.06191945 -0.04498714 -0.4847759 -0.02365112 -0.07279068 -0.4847759 0.02365112 -0.07279068 -0.4847759 0.06191945 -0.04498714 -0.4847759 0.1414213 0 -0.4414214 0.1144123 0.08312535 -0.4414214 0.04370158 0.1344997 -0.4414214 -0.04370158 0.1344997 -0.4414214 -0.1144123 0.08312535 -0.4414214 -0.1414213 0 -0.4414214 -0.1144123 -0.08312541 -0.4414214 -0.04370158 -0.1344997 -0.4414214 0.04370158 -0.1344997 -0.4414214 0.1144123 -0.08312535 -0.4414214 0.1847759 0 -0.3765367 0.1494868 0.1086086 -0.3765367 0.05709886 0.1757323 -0.3765367 -0.05709892 0.1757323 -0.3765367 -0.1494868 0.1086085 -0.3765367 -0.1847759 0 -0.3765367 -0.1494868 -0.1086086 -0.3765367 -0.05709886 -0.1757323 -0.3765367 0.05709886 -0.1757323 -0.3765367 0.1494868 -0.1086086 -0.3765367 0.2 0 -0.3 0.1618034 0.117557 -0.3 0.0618034 0.1902113 -0.3 -0.0618034 0.1902112 -0.3 -0.1618034 0.117557 -0.3 -0.2 0 -0.3 -0.1618033 -0.1175571 -0.3 -0.0618034 -0.1902112 -0.3 0.0618034 -0.1902112 -0.3 0.1618034 -0.1175571 -0.3 0.2 0 0.3 0.1618034 0.117557 0.3 0.0618034 0.1902113 0.3 -0.0618034 0.1902112 0.3 -0.1618034 0.117557 0.3 -0.2 0 0.3 -0.1618033 -0.1175571 0.3 -0.0618034 -0.1902112 0.3 0.0618034 -0.1902112 0.3 0.1618034 -0.1175571 0.3 0.1847759 0 0.3765367 0.1494868 0.1086086 0.3765367 0.05709886 0.1757323 0.3765367 -0.05709892 0.1757323 0.3765367 -0.1494868 0.1086085 0.3765367 -0.1847759 0 0.3765367 -0.1494868 -0.1086086 0.3765367 -0.05709886 -0.1757323 0.3765367 0.05709886 -0.1757323 0.3765367 0.1494868 -0.1086086 0.3765367 0.1414213 0 0.4414214 0.1144123 0.08312535 0.4414214 0.04370158 0.1344997 0.4414214 -0.04370158 0.1344997 0.4414214 -0.1144123 0.08312535 0.4414214 -0.1414213 0 0.4414214 -0.1144123 -0.08312541 0.4414214 -0.04370158 -0.1344997 0.4414214 0.04370158 -0.1344997 0.4414214 0.1144123 -0.08312535 0.4414214 0.07653665 0 0.4847759 0.06191945 0.04498708 0.4847759 0.02365112 0.07279068 0.4847759 -0.02365112 0.07279068 0.4847759 -0.06191945 0.04498708 0.4847759 -0.07653665 0 0.4847759 -0.06191945 -0.04498714 0.4847759 -0.02365112 -0.07279068 0.4847759 0.02365112 -0.07279068 0.4847759 0.06191945 -0.04498714 0.4847759 0 0 0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_004-mesh-positions-array" count="82" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_004-mesh-normals">
+          <float_array id="geometry_004-mesh-normals-array" count="246">0.335672 0.2438796 -0.909861 0.4149122 0 -0.9098615 0 0 -1 0.1282153 0.3946048 -0.9098615 -0.1282151 0.3946057 -0.9098612 -0.3356712 0.2438791 -0.9098615 -0.4149127 4.43827e-7 -0.9098612 -0.3356719 -0.2438797 -0.9098612 -0.1282147 -0.3946049 -0.9098615 0.1282144 -0.3946055 -0.9098614 0.3356716 -0.2438797 -0.9098612 0.7254421 -8.22454e-7 -0.6882833 0.2241736 0.6899362 -0.6882836 0.5868975 0.4264058 -0.6882801 -0.5868946 0.4264049 -0.6882831 -0.224174 0.6899392 -0.6882805 -0.7254438 -1.56063e-6 -0.6882814 -0.2241738 -0.6899362 -0.6882835 -0.5868967 -0.4264064 -0.6882804 0.224175 -0.6899375 -0.6882818 0.5868964 -0.4264065 -0.6882807 0.9291407 6.12058e-7 -0.3697264 0.2871201 0.8836651 -0.3697273 0.7516928 0.5461338 -0.3697241 -0.287125 0.8836638 -0.3697264 -0.7516936 0.5461311 -0.3697264 -0.7516935 -0.5461314 -0.3697263 -0.9291411 0 -0.3697254 -0.2871221 -0.8836639 -0.3697283 0.287121 -0.883665 -0.3697264 0.7516911 -0.5461348 -0.3697264 0.9953631 1.66293e-6 -0.0961892 0.8052648 0.5850611 -0.09618914 -0.3075866 0.9466459 -0.0961892 0.307582 0.9466473 -0.09618926 -0.8052672 0.5850576 -0.0961892 -0.9953631 -2.24362e-6 -0.09618902 -0.8052645 -0.5850614 -0.09618914 -0.3075824 -0.9466472 -0.0961892 0.3075858 -0.946646 -0.0961892 0.8052666 -0.5850584 -0.09618914 0.9953631 -1.73057e-6 0.0961892 0.8052667 0.5850583 0.09618908 0.3075857 0.9466461 0.09618914 -0.3075826 0.9466471 0.09618926 -0.8052648 0.5850611 0.0961892 -0.9953631 1.96029e-6 0.09618902 -0.8052669 -0.585058 0.09618914 -0.3075861 -0.9466459 0.09618937 0.3075824 -0.9466472 0.09618914 0.8052647 -0.5850612 0.0961892 0.9291407 -6.69601e-7 0.3697263 0.7516912 0.5461347 0.3697263 0.287118 0.8836652 0.3697284 -0.2871227 0.8836654 0.3697244 -0.7516904 0.5461356 0.3697263 -0.7516934 -0.5461313 0.3697263 -0.9291402 2.73074e-6 0.3697276 -0.287123 -0.8836649 0.3697254 0.2871221 -0.8836639 0.3697283 0.7516926 -0.5461339 0.3697243 0.7254433 -6.47496e-7 0.688282 0.5868963 0.4264045 0.688282 -0.2241732 0.6899386 0.6882814 0.2241755 0.6899369 0.6882823 -0.5868958 0.4264054 0.6882818 -0.7254433 5.55544e-7 0.688282 -0.5868964 -0.4264045 0.6882817 -0.2241747 -0.6899375 0.6882819 0.5868974 -0.4264059 0.6882801 0.2241739 -0.6899362 0.6882835 0.4149128 5.50445e-7 0.9098612 0.3356713 0.2438799 0.9098613 0.1282147 0.3946054 0.9098613 -0.1282156 0.3946051 0.9098613 -0.3356718 0.2438789 0.9098613 -0.4149127 -6.04994e-7 0.9098612 -0.335671 -0.2438799 0.9098613 -0.1282142 -0.3946055 0.9098613 0.3356719 -0.2438796 0.9098612 0.128215 -0.3946049 0.9098616 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#geometry_004-mesh-normals-array" count="82" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_004-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_004-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_005-material" count="160">
+          <input semantic="VERTEX" source="#geometry_004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_004-mesh-normals" offset="1"/>
+          <p>2 0 1 1 0 2 3 3 2 0 0 2 4 4 3 3 0 2 5 5 4 4 0 2 6 6 5 5 0 2 7 7 6 6 0 2 8 8 7 7 0 2 9 9 8 8 0 2 10 10 9 9 0 2 1 1 10 10 0 2 2 0 11 11 1 1 2 0 13 12 12 13 4 4 13 12 3 3 4 4 15 14 14 15 6 6 15 14 5 5 7 7 16 16 6 6 7 7 18 17 17 18 9 9 18 17 8 8 10 10 19 19 9 9 10 10 11 11 20 20 12 13 21 21 11 11 12 13 23 22 22 23 14 15 23 22 13 12 15 14 24 24 14 15 16 16 25 25 15 14 16 16 27 26 26 27 17 18 28 28 27 26 19 19 28 28 18 17 20 20 29 29 19 19 11 11 30 30 20 20 22 23 31 31 21 21 23 22 32 32 22 23 23 22 34 33 33 34 24 24 35 35 34 33 25 25 36 36 35 35 27 26 36 36 26 27 28 28 37 37 27 26 29 29 38 38 28 28 30 30 39 39 29 29 21 21 40 40 30 30 32 32 41 41 31 31 33 34 42 42 32 32 34 33 43 43 33 34 35 35 44 44 34 33 36 36 45 45 35 35 37 37 46 46 36 36 38 38 47 47 37 37 39 39 48 48 38 38 40 40 49 49 39 39 31 31 50 50 40 40 42 42 51 51 41 41 43 43 52 52 42 42 44 44 53 53 43 43 45 45 54 54 44 44 46 46 55 55 45 45 46 46 57 56 56 57 47 47 58 58 57 56 49 49 58 58 48 48 50 50 59 59 49 49 41 41 60 60 50 50 52 52 61 61 51 51 53 53 62 62 52 52 53 53 64 63 63 64 55 55 64 63 54 54 56 57 65 65 55 55 57 56 66 66 56 57 58 58 67 67 57 56 59 59 68 68 58 58 59 59 70 69 69 70 51 51 70 69 60 60 62 62 71 71 61 61 63 64 72 72 62 62 64 63 73 73 63 64 65 65 74 74 64 63 66 66 75 75 65 65 67 67 76 76 66 66 68 68 77 77 67 67 69 70 78 78 68 68 69 70 80 79 79 80 61 61 80 79 70 69 71 71 72 72 81 81 72 72 73 73 81 81 73 73 74 74 81 81 74 74 75 75 81 81 75 75 76 76 81 81 76 76 77 77 81 81 77 77 78 78 81 81 78 78 79 80 81 81 79 80 80 79 81 81 80 79 71 71 81 81 2 0 12 13 11 11 2 0 3 3 13 12 4 4 14 15 13 12 4 4 5 5 15 14 6 6 16 16 15 14 7 7 17 18 16 16 7 7 8 8 18 17 9 9 19 19 18 17 10 10 20 20 19 19 10 10 1 1 11 11 12 13 22 23 21 21 12 13 13 12 23 22 14 15 24 24 23 22 15 14 25 25 24 24 16 16 26 27 25 25 16 16 17 18 27 26 17 18 18 17 28 28 19 19 29 29 28 28 20 20 30 30 29 29 11 11 21 21 30 30 22 23 32 32 31 31 23 22 33 34 32 32 23 22 24 24 34 33 24 24 25 25 35 35 25 25 26 27 36 36 27 26 37 37 36 36 28 28 38 38 37 37 29 29 39 39 38 38 30 30 40 40 39 39 21 21 31 31 40 40 32 32 42 42 41 41 33 34 43 43 42 42 34 33 44 44 43 43 35 35 45 45 44 44 36 36 46 46 45 45 37 37 47 47 46 46 38 38 48 48 47 47 39 39 49 49 48 48 40 40 50 50 49 49 31 31 41 41 50 50 42 42 52 52 51 51 43 43 53 53 52 52 44 44 54 54 53 53 45 45 55 55 54 54 46 46 56 57 55 55 46 46 47 47 57 56 47 47 48 48 58 58 49 49 59 59 58 58 50 50 60 60 59 59 41 41 51 51 60 60 52 52 62 62 61 61 53 53 63 64 62 62 53 53 54 54 64 63 55 55 65 65 64 63 56 57 66 66 65 65 57 56 67 67 66 66 58 58 68 68 67 67 59 59 69 70 68 68 59 59 60 60 70 69 51 51 61 61 70 69 62 62 72 72 71 71 63 64 73 73 72 72 64 63 74 74 73 73 65 65 75 75 74 74 66 66 76 76 75 75 67 67 77 77 76 76 68 68 78 78 77 77 69 70 79 80 78 78 69 70 70 69 80 79 61 61 71 71 80 79</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_003-mesh" name="geometry.003">
+      <mesh>
+        <source id="geometry_003-mesh-positions">
+          <float_array id="geometry_003-mesh-positions-array" count="276">0 0 -1 0.309017 0 -0.9510565 0.25 0.1816356 -0.9510565 0.09549146 0.2938926 -0.9510565 -0.09549152 0.2938926 -0.9510565 -0.25 0.1816356 -0.9510565 -0.309017 0 -0.9510565 -0.2499999 -0.1816357 -0.9510565 -0.09549152 -0.2938926 -0.9510565 0.09549152 -0.2938926 -0.9510565 0.25 -0.1816356 -0.9510565 0.5877853 0 -0.809017 0.4755283 0.3454915 -0.809017 0.1816356 0.5590171 -0.809017 -0.1816357 0.559017 -0.809017 -0.4755283 0.3454915 -0.809017 -0.5877853 0 -0.809017 -0.4755281 -0.3454917 -0.809017 -0.1816357 -0.559017 -0.809017 0.1816357 -0.559017 -0.809017 0.4755282 -0.3454915 -0.809017 0.809017 0 -0.5877853 0.6545085 0.4755282 -0.5877853 0.25 0.7694209 -0.5877853 -0.2500001 0.7694209 -0.5877853 -0.6545085 0.4755282 -0.5877853 -0.809017 0 -0.5877853 -0.6545083 -0.4755285 -0.5877853 -0.2500001 -0.7694209 -0.5877853 0.2500001 -0.7694209 -0.5877853 0.6545085 -0.4755283 -0.5877853 0.9510565 0 -0.309017 0.7694209 0.559017 -0.309017 0.2938926 0.9045085 -0.309017 -0.2938928 0.9045085 -0.309017 -0.769421 0.559017 -0.309017 -0.9510565 0 -0.309017 -0.7694207 -0.5590173 -0.309017 -0.2938928 -0.9045085 -0.309017 0.2938928 -0.9045085 -0.309017 0.7694209 -0.5590171 -0.309017 1 0 0 0.809017 0.5877853 0 0.309017 0.9510565 0 -0.3090171 0.9510565 0 -0.8090171 0.5877852 0 -1 0 0 -0.8090168 -0.5877856 0 -0.3090171 -0.9510565 0 0.3090171 -0.9510565 0 0.809017 -0.5877853 0 0.9510565 0 0.3090171 0.7694209 0.559017 0.3090171 0.2938926 0.9045085 0.3090171 -0.2938928 0.9045084 0.3090171 -0.7694209 0.5590169 0.3090171 -0.9510565 0 0.3090171 -0.7694206 -0.5590173 0.3090171 -0.2938927 -0.9045084 0.3090171 0.2938928 -0.9045084 0.3090171 0.7694208 -0.559017 0.3090171 0.809017 0 0.5877853 0.6545085 0.4755282 0.5877853 0.25 0.7694209 0.5877853 -0.2500001 0.7694209 0.5877853 -0.6545085 0.4755282 0.5877853 -0.809017 0 0.5877853 -0.6545083 -0.4755285 0.5877853 -0.2500001 -0.7694209 0.5877853 0.2500001 -0.7694209 0.5877853 0.6545085 -0.4755283 0.5877853 0.5877853 0 0.809017 0.4755282 0.3454915 0.809017 0.1816356 0.559017 0.809017 -0.1816357 0.559017 0.809017 -0.4755283 0.3454915 0.809017 -0.5877853 0 0.809017 -0.4755281 -0.3454917 0.809017 -0.1816357 -0.559017 0.809017 0.1816357 -0.559017 0.809017 0.4755282 -0.3454915 0.809017 0.3090171 0 0.9510565 0.2500001 0.1816356 0.9510565 0.09549146 0.2938927 0.9510565 -0.09549152 0.2938927 0.9510565 -0.2500001 0.1816356 0.9510565 -0.3090171 0 0.9510565 -0.25 -0.1816357 0.9510565 -0.09549152 -0.2938927 0.9510565 0.09549152 -0.2938927 0.9510565 0.25 -0.1816357 0.9510565 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#geometry_003-mesh-positions-array" count="92" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_003-mesh-normals">
+          <float_array id="geometry_003-mesh-normals-array" count="276">0.2724099 0.1979174 -0.9416059 0.3367172 0 -0.9416059 0 0 -1 0.1040511 0.3202371 -0.9416059 -0.1040515 0.320237 -0.9416059 -0.27241 0.1979174 -0.9416058 -0.3367173 -1.24493e-7 -0.9416059 -0.2724097 -0.1979175 -0.9416059 -0.1040511 -0.3202371 -0.9416059 0.1040512 -0.3202371 -0.9416059 0.2724097 -0.1979174 -0.941606 0.6074181 2.21974e-6 -0.7943823 0.4914103 0.3570321 -0.7943829 -0.1877012 0.5776877 -0.7943835 0.1877037 0.5776897 -0.7943815 -0.6074179 3.34208e-7 -0.7943825 -0.4914128 0.3570322 -0.7943812 -0.4914097 -0.3570314 -0.7943835 -0.1877002 -0.5776896 -0.7943824 0.4914109 -0.3570298 -0.7943835 0.1877037 -0.5776897 -0.7943815 0.8191986 3.48546e-6 -0.5735101 0.2531483 0.7791035 -0.5735101 0.6627461 0.4815141 -0.5735084 -0.2531442 0.7791048 -0.57351 -0.6627449 0.4815115 -0.5735119 -0.8191986 -3.674e-6 -0.5735101 -0.6627436 -0.4815152 -0.5735104 -0.2531435 -0.7791053 -0.5735098 0.2531497 -0.779103 -0.5735101 0.6627476 -0.48151 -0.5735101 0.9538374 2.94964e-7 -0.3003237 0.7716704 0.5606518 -0.3003237 0.2947516 0.9071534 -0.3003237 -0.2947523 0.9071531 -0.3003236 -0.7716704 0.5606517 -0.3003242 -0.9538374 8.12445e-7 -0.3003237 -0.2947512 -0.9071536 -0.3003235 -0.7716705 -0.5606517 -0.3003237 0.2947522 -0.9071532 -0.3003237 0.7716708 -0.5606513 -0.3003236 1 -3.58541e-6 -1.68343e-6 0.8090192 0.5877823 1.85511e-6 0.309017 0.9510566 0 -0.3090171 0.9510565 0 -1 -7.42573e-6 0 -0.8090193 0.5877823 -1.64957e-6 -0.8090148 -0.5877884 1.90459e-6 -0.309017 -0.9510565 3.53854e-7 0.3090171 -0.9510565 -3.0702e-7 0.809017 -0.5877853 0 0.7716705 0.5606518 0.300324 0.9538375 0 0.3003237 0.2947523 0.9071531 0.3003237 -0.2947514 0.9071536 0.3003235 -0.7716701 0.5606522 0.300324 -0.9538373 4.81257e-7 0.3003239 -0.7716711 -0.5606512 0.3003236 -0.2947525 -0.907153 0.3003242 0.2947517 -0.9071534 0.3003234 0.7716703 -0.5606521 0.3003235 0.8191984 -2.93004e-6 0.5735104 0.6627477 0.4815099 0.5735101 0.2531496 0.779103 0.5735102 -0.6627442 0.4815145 0.5735101 -0.2531437 0.7791053 0.5735096 -0.8191984 2.72621e-6 0.5735104 -0.2531465 -0.7791051 0.5735087 -0.6627446 -0.4815124 0.5735116 0.2531452 -0.7791032 0.5735118 0.6627467 -0.4815137 0.573508 0.6074179 4.19008e-7 0.7943825 0.4914129 0.3570313 0.7943816 0.1877045 0.577688 0.7943825 -0.1877003 0.5776895 0.7943825 -0.49141 0.357033 0.7943826 -0.6074179 2.0676e-6 0.7943826 -0.1877035 -0.5776879 0.7943828 -0.4914125 -0.3570306 0.7943821 0.49141 -0.3570302 0.7943838 0.1877012 -0.5776895 0.7943822 0.2724099 0.1979174 0.9416059 0.3367173 0 0.9416058 0.1040514 0.3202371 0.9416058 -0.1040514 0.3202371 0.9416059 -0.27241 0.1979174 0.9416059 -0.3367174 -1.72093e-7 0.9416059 -0.2724101 -0.1979175 0.9416059 -0.1040511 -0.3202372 0.9416058 0.1040514 -0.3202372 0.9416058 0.27241 -0.1979174 0.9416059 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#geometry_003-mesh-normals-array" count="92" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_003-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_003-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_002-material" count="180">
+          <input semantic="VERTEX" source="#geometry_003-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_003-mesh-normals" offset="1"/>
+          <p>2 0 1 1 0 2 3 3 2 0 0 2 4 4 3 3 0 2 5 5 4 4 0 2 6 6 5 5 0 2 7 7 6 6 0 2 8 8 7 7 0 2 9 9 8 8 0 2 10 10 9 9 0 2 1 1 10 10 0 2 2 0 11 11 1 1 3 3 12 12 2 0 3 3 14 13 13 14 5 5 14 13 4 4 5 5 16 15 15 16 6 6 17 17 16 15 8 8 17 17 7 7 9 9 18 18 8 8 9 9 20 19 19 20 1 1 20 19 10 10 12 12 21 21 11 11 12 12 23 22 22 23 13 14 24 24 23 22 14 13 25 25 24 24 16 15 25 25 15 16 17 17 26 26 16 15 18 18 27 27 17 17 19 20 28 28 18 18 20 19 29 29 19 20 11 11 30 30 20 19 22 23 31 31 21 21 23 22 32 32 22 23 24 24 33 33 23 22 25 25 34 34 24 24 26 26 35 35 25 25 27 27 36 36 26 26 27 27 38 37 37 38 29 29 38 37 28 28 30 30 39 39 29 29 21 21 40 40 30 30 32 32 41 41 31 31 33 33 42 42 32 32 34 34 43 43 33 33 35 35 44 44 34 34 35 35 46 45 45 46 36 36 47 47 46 45 38 37 47 47 37 38 39 39 48 48 38 37 40 40 49 49 39 39 31 31 50 50 40 40 41 41 52 51 51 52 43 43 52 51 42 42 44 44 53 53 43 43 45 46 54 54 44 44 46 45 55 55 45 46 47 47 56 56 46 45 48 48 57 57 47 47 49 49 58 58 48 48 50 50 59 59 49 49 41 41 60 60 50 50 52 51 61 61 51 52 53 53 62 62 52 51 54 54 63 63 53 53 54 54 65 64 64 65 55 55 66 66 65 64 57 57 66 66 56 56 57 57 68 67 67 68 59 59 68 67 58 58 60 60 69 69 59 59 60 60 61 61 70 70 62 62 71 71 61 61 63 63 72 72 62 62 64 65 73 73 63 63 65 64 74 74 64 65 66 66 75 75 65 64 67 68 76 76 66 66 67 68 78 77 77 78 69 69 78 77 68 67 69 69 80 79 79 80 61 61 80 79 70 70 71 71 82 81 81 82 73 73 82 81 72 72 74 74 83 83 73 73 75 75 84 84 74 74 76 76 85 85 75 75 77 78 86 86 76 76 78 77 87 87 77 78 79 80 88 88 78 77 80 79 89 89 79 80 80 79 81 82 90 90 81 82 82 81 91 91 82 81 83 83 91 91 83 83 84 84 91 91 84 84 85 85 91 91 85 85 86 86 91 91 86 86 87 87 91 91 87 87 88 88 91 91 88 88 89 89 91 91 89 89 90 90 91 91 90 90 81 82 91 91 2 0 12 12 11 11 3 3 13 14 12 12 3 3 4 4 14 13 5 5 15 16 14 13 5 5 6 6 16 15 6 6 7 7 17 17 8 8 18 18 17 17 9 9 19 20 18 18 9 9 10 10 20 19 1 1 11 11 20 19 12 12 22 23 21 21 12 12 13 14 23 22 13 14 14 13 24 24 14 13 15 16 25 25 16 15 26 26 25 25 17 17 27 27 26 26 18 18 28 28 27 27 19 20 29 29 28 28 20 19 30 30 29 29 11 11 21 21 30 30 22 23 32 32 31 31 23 22 33 33 32 32 24 24 34 34 33 33 25 25 35 35 34 34 26 26 36 36 35 35 27 27 37 38 36 36 27 27 28 28 38 37 29 29 39 39 38 37 30 30 40 40 39 39 21 21 31 31 40 40 32 32 42 42 41 41 33 33 43 43 42 42 34 34 44 44 43 43 35 35 45 46 44 44 35 35 36 36 46 45 36 36 37 38 47 47 38 37 48 48 47 47 39 39 49 49 48 48 40 40 50 50 49 49 31 31 41 41 50 50 41 41 42 42 52 51 43 43 53 53 52 51 44 44 54 54 53 53 45 46 55 55 54 54 46 45 56 56 55 55 47 47 57 57 56 56 48 48 58 58 57 57 49 49 59 59 58 58 50 50 60 60 59 59 41 41 51 52 60 60 52 51 62 62 61 61 53 53 63 63 62 62 54 54 64 65 63 63 54 54 55 55 65 64 55 55 56 56 66 66 57 57 67 68 66 66 57 57 58 58 68 67 59 59 69 69 68 67 60 60 70 70 69 69 60 60 51 52 61 61 62 62 72 72 71 71 63 63 73 73 72 72 64 65 74 74 73 73 65 64 75 75 74 74 66 66 76 76 75 75 67 68 77 78 76 76 67 68 68 67 78 77 69 69 79 80 78 77 69 69 70 70 80 79 61 61 71 71 80 79 71 71 72 72 82 81 73 73 83 83 82 81 74 74 84 84 83 83 75 75 85 85 84 84 76 76 86 86 85 85 77 78 87 87 86 86 78 77 88 88 87 87 79 80 89 89 88 88 80 79 90 90 89 89 80 79 71 71 81 82</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_002-mesh" name="geometry.002">
+      <mesh>
+        <source id="geometry_002-mesh-positions">
+          <float_array id="geometry_002-mesh-positions-array" count="276">0 0 -0.5 0.1545085 0 -0.4755282 0.125 0.0908178 -0.4755282 0.0477457 0.1469463 -0.4755282 -0.04774576 0.1469463 -0.4755282 -0.125 0.0908178 -0.4755282 -0.1545085 0 -0.4755282 -0.125 -0.0908178 -0.4755282 -0.04774576 -0.1469463 -0.4755282 0.04774576 -0.1469463 -0.4755282 0.125 -0.0908178 -0.4755282 0.2938926 0 -0.4045085 0.2377641 0.1727457 -0.4045085 0.0908178 0.2795085 -0.4045085 -0.09081786 0.2795085 -0.4045085 -0.2377641 0.1727457 -0.4045085 -0.2938926 0 -0.4045085 -0.2377641 -0.1727458 -0.4045085 -0.0908178 -0.2795085 -0.4045085 0.09081786 -0.2795085 -0.4045085 0.2377641 -0.1727458 -0.4045085 0.4045085 0 -0.2938926 0.3272542 0.2377641 -0.2938926 0.125 0.3847104 -0.2938926 -0.125 0.3847104 -0.2938926 -0.3272542 0.2377641 -0.2938926 -0.4045085 0 -0.2938926 -0.3272541 -0.2377642 -0.2938926 -0.125 -0.3847104 -0.2938926 0.125 -0.3847104 -0.2938926 0.3272542 -0.2377641 -0.2938926 0.4755282 0 -0.1545085 0.3847104 0.2795085 -0.1545085 0.1469463 0.4522542 -0.1545085 -0.1469464 0.4522542 -0.1545085 -0.3847105 0.2795085 -0.1545085 -0.4755282 0 -0.1545085 -0.3847103 -0.2795087 -0.1545085 -0.1469463 -0.4522542 -0.1545085 0.1469463 -0.4522542 -0.1545085 0.3847104 -0.2795085 -0.1545085 0.5 0 0 0.4045085 0.2938926 0 0.1545085 0.4755282 0 -0.1545085 0.4755282 0 -0.4045085 0.2938926 0 -0.5 0 0 -0.4045084 -0.2938928 0 -0.1545085 -0.4755282 0 0.1545085 -0.4755282 0 0.4045085 -0.2938926 0 0.4755282 0 0.1545085 0.3847104 0.2795085 0.1545085 0.1469463 0.4522542 0.1545085 -0.1469464 0.4522542 0.1545085 -0.3847104 0.2795084 0.1545085 -0.4755282 0 0.1545085 -0.3847103 -0.2795086 0.1545085 -0.1469463 -0.4522542 0.1545085 0.1469463 -0.4522542 0.1545085 0.3847104 -0.2795085 0.1545085 0.4045085 0 0.2938926 0.3272542 0.2377641 0.2938926 0.125 0.3847104 0.2938926 -0.125 0.3847104 0.2938926 -0.3272542 0.2377641 0.2938926 -0.4045085 0 0.2938926 -0.3272541 -0.2377642 0.2938926 -0.125 -0.3847104 0.2938926 0.125 -0.3847104 0.2938926 0.3272542 -0.2377641 0.2938926 0.2938926 0 0.4045085 0.2377641 0.1727457 0.4045085 0.0908178 0.2795085 0.4045085 -0.09081786 0.2795085 0.4045085 -0.2377641 0.1727457 0.4045085 -0.2938926 0 0.4045085 -0.237764 -0.1727458 0.4045085 -0.0908178 -0.2795085 0.4045085 0.0908178 -0.2795085 0.4045085 0.2377641 -0.1727457 0.4045085 0.1545085 0 0.4755282 0.125 0.0908178 0.4755282 0.0477457 0.1469463 0.4755282 -0.04774576 0.1469463 0.4755282 -0.125 0.0908178 0.4755282 -0.1545085 0 0.4755282 -0.125 -0.09081786 0.4755282 -0.04774576 -0.1469463 0.4755282 0.04774576 -0.1469463 0.4755282 0.125 -0.0908178 0.4755282 0 0 0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_002-mesh-positions-array" count="92" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_002-mesh-normals">
+          <float_array id="geometry_002-mesh-normals-array" count="276">0.2724099 0.1979174 -0.9416059 0.3367172 0 -0.9416059 0 0 -1 0.1040511 0.3202371 -0.9416059 -0.1040515 0.320237 -0.9416059 -0.27241 0.1979174 -0.9416058 -0.3367173 -1.24493e-7 -0.9416059 -0.2724097 -0.1979175 -0.9416059 -0.1040511 -0.3202371 -0.9416059 0.1040512 -0.3202371 -0.9416059 0.2724097 -0.1979174 -0.941606 0.6074181 2.21974e-6 -0.7943823 0.4914103 0.3570321 -0.7943829 -0.1877012 0.5776877 -0.7943835 0.1877037 0.5776897 -0.7943815 -0.6074179 3.34208e-7 -0.7943825 -0.4914128 0.3570322 -0.7943812 -0.4914097 -0.3570314 -0.7943835 -0.1877002 -0.5776896 -0.7943824 0.4914109 -0.3570298 -0.7943835 0.1877037 -0.5776897 -0.7943815 0.8191986 3.48546e-6 -0.5735101 0.2531483 0.7791035 -0.5735101 0.6627461 0.4815141 -0.5735084 -0.2531442 0.7791048 -0.57351 -0.6627449 0.4815115 -0.5735119 -0.8191986 -3.674e-6 -0.5735101 -0.6627436 -0.4815152 -0.5735104 -0.2531435 -0.7791053 -0.5735098 0.2531497 -0.779103 -0.5735101 0.6627476 -0.48151 -0.5735101 0.9538374 2.94964e-7 -0.3003237 0.7716704 0.5606518 -0.3003237 0.2947516 0.9071534 -0.3003237 -0.2947523 0.9071531 -0.3003236 -0.7716704 0.5606517 -0.3003242 -0.9538374 8.12445e-7 -0.3003237 -0.2947512 -0.9071536 -0.3003235 -0.7716705 -0.5606517 -0.3003237 0.2947522 -0.9071532 -0.3003237 0.7716708 -0.5606513 -0.3003236 1 -3.58541e-6 -1.68343e-6 0.8090192 0.5877823 1.85511e-6 0.309017 0.9510566 0 -0.3090171 0.9510565 0 -1 -7.42573e-6 0 -0.8090193 0.5877823 -1.64957e-6 -0.8090148 -0.5877884 1.90459e-6 -0.309017 -0.9510565 3.53854e-7 0.3090171 -0.9510565 -3.0702e-7 0.809017 -0.5877853 0 0.7716705 0.5606518 0.300324 0.9538375 0 0.3003237 0.2947523 0.9071531 0.3003237 -0.2947514 0.9071536 0.3003235 -0.7716701 0.5606522 0.300324 -0.9538373 4.81257e-7 0.3003239 -0.7716711 -0.5606512 0.3003236 -0.2947525 -0.907153 0.3003242 0.2947517 -0.9071534 0.3003234 0.7716703 -0.5606521 0.3003235 0.8191984 -2.93004e-6 0.5735104 0.6627477 0.4815099 0.5735101 0.2531496 0.779103 0.5735102 -0.6627442 0.4815145 0.5735101 -0.2531437 0.7791053 0.5735096 -0.8191984 2.72621e-6 0.5735104 -0.2531465 -0.7791051 0.5735087 -0.6627446 -0.4815124 0.5735116 0.2531452 -0.7791032 0.5735118 0.6627467 -0.4815137 0.573508 0.6074179 4.19008e-7 0.7943825 0.4914129 0.3570313 0.7943816 0.1877045 0.577688 0.7943825 -0.1877003 0.5776895 0.7943825 -0.49141 0.357033 0.7943826 -0.6074179 2.0676e-6 0.7943826 -0.1877035 -0.5776879 0.7943828 -0.4914125 -0.3570306 0.7943821 0.49141 -0.3570302 0.7943838 0.1877012 -0.5776895 0.7943822 0.2724099 0.1979174 0.9416059 0.3367173 0 0.9416058 0.1040514 0.3202371 0.9416058 -0.1040514 0.3202371 0.9416059 -0.27241 0.1979174 0.9416059 -0.3367174 -1.72093e-7 0.9416059 -0.2724101 -0.1979175 0.9416059 -0.1040511 -0.3202372 0.9416058 0.1040514 -0.3202372 0.9416058 0.27241 -0.1979174 0.9416059 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#geometry_002-mesh-normals-array" count="92" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_002-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_002-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_003-material" count="180">
+          <input semantic="VERTEX" source="#geometry_002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_002-mesh-normals" offset="1"/>
+          <p>2 0 1 1 0 2 3 3 2 0 0 2 4 4 3 3 0 2 5 5 4 4 0 2 6 6 5 5 0 2 7 7 6 6 0 2 8 8 7 7 0 2 9 9 8 8 0 2 10 10 9 9 0 2 1 1 10 10 0 2 2 0 11 11 1 1 3 3 12 12 2 0 3 3 14 13 13 14 5 5 14 13 4 4 5 5 16 15 15 16 6 6 17 17 16 15 8 8 17 17 7 7 9 9 18 18 8 8 9 9 20 19 19 20 1 1 20 19 10 10 12 12 21 21 11 11 12 12 23 22 22 23 13 14 24 24 23 22 14 13 25 25 24 24 16 15 25 25 15 16 17 17 26 26 16 15 18 18 27 27 17 17 19 20 28 28 18 18 20 19 29 29 19 20 11 11 30 30 20 19 22 23 31 31 21 21 23 22 32 32 22 23 24 24 33 33 23 22 25 25 34 34 24 24 26 26 35 35 25 25 27 27 36 36 26 26 27 27 38 37 37 38 29 29 38 37 28 28 30 30 39 39 29 29 21 21 40 40 30 30 32 32 41 41 31 31 33 33 42 42 32 32 34 34 43 43 33 33 35 35 44 44 34 34 35 35 46 45 45 46 36 36 47 47 46 45 38 37 47 47 37 38 39 39 48 48 38 37 40 40 49 49 39 39 31 31 50 50 40 40 41 41 52 51 51 52 43 43 52 51 42 42 44 44 53 53 43 43 45 46 54 54 44 44 46 45 55 55 45 46 47 47 56 56 46 45 48 48 57 57 47 47 49 49 58 58 48 48 50 50 59 59 49 49 41 41 60 60 50 50 52 51 61 61 51 52 53 53 62 62 52 51 54 54 63 63 53 53 54 54 65 64 64 65 55 55 66 66 65 64 57 57 66 66 56 56 57 57 68 67 67 68 59 59 68 67 58 58 60 60 69 69 59 59 60 60 61 61 70 70 62 62 71 71 61 61 63 63 72 72 62 62 64 65 73 73 63 63 65 64 74 74 64 65 66 66 75 75 65 64 67 68 76 76 66 66 67 68 78 77 77 78 69 69 78 77 68 67 69 69 80 79 79 80 61 61 80 79 70 70 71 71 82 81 81 82 73 73 82 81 72 72 74 74 83 83 73 73 75 75 84 84 74 74 76 76 85 85 75 75 77 78 86 86 76 76 78 77 87 87 77 78 79 80 88 88 78 77 80 79 89 89 79 80 80 79 81 82 90 90 81 82 82 81 91 91 82 81 83 83 91 91 83 83 84 84 91 91 84 84 85 85 91 91 85 85 86 86 91 91 86 86 87 87 91 91 87 87 88 88 91 91 88 88 89 89 91 91 89 89 90 90 91 91 90 90 81 82 91 91 2 0 12 12 11 11 3 3 13 14 12 12 3 3 4 4 14 13 5 5 15 16 14 13 5 5 6 6 16 15 6 6 7 7 17 17 8 8 18 18 17 17 9 9 19 20 18 18 9 9 10 10 20 19 1 1 11 11 20 19 12 12 22 23 21 21 12 12 13 14 23 22 13 14 14 13 24 24 14 13 15 16 25 25 16 15 26 26 25 25 17 17 27 27 26 26 18 18 28 28 27 27 19 20 29 29 28 28 20 19 30 30 29 29 11 11 21 21 30 30 22 23 32 32 31 31 23 22 33 33 32 32 24 24 34 34 33 33 25 25 35 35 34 34 26 26 36 36 35 35 27 27 37 38 36 36 27 27 28 28 38 37 29 29 39 39 38 37 30 30 40 40 39 39 21 21 31 31 40 40 32 32 42 42 41 41 33 33 43 43 42 42 34 34 44 44 43 43 35 35 45 46 44 44 35 35 36 36 46 45 36 36 37 38 47 47 38 37 48 48 47 47 39 39 49 49 48 48 40 40 50 50 49 49 31 31 41 41 50 50 41 41 42 42 52 51 43 43 53 53 52 51 44 44 54 54 53 53 45 46 55 55 54 54 46 45 56 56 55 55 47 47 57 57 56 56 48 48 58 58 57 57 49 49 59 59 58 58 50 50 60 60 59 59 41 41 51 52 60 60 52 51 62 62 61 61 53 53 63 63 62 62 54 54 64 65 63 63 54 54 55 55 65 64 55 55 56 56 66 66 57 57 67 68 66 66 57 57 58 58 68 67 59 59 69 69 68 67 60 60 70 70 69 69 60 60 51 52 61 61 62 62 72 72 71 71 63 63 73 73 72 72 64 65 74 74 73 73 65 64 75 75 74 74 66 66 76 76 75 75 67 68 77 78 76 76 67 68 68 67 78 77 69 69 79 80 78 77 69 69 70 70 80 79 61 61 71 71 80 79 71 71 72 72 82 81 73 73 83 83 82 81 74 74 84 84 83 83 75 75 85 85 84 84 76 76 86 86 85 85 77 78 87 87 86 86 78 77 88 88 87 87 79 80 89 89 88 88 80 79 90 90 89 89 80 79 71 71 81 82</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry_001-mesh" name="geometry.001">
+      <mesh>
+        <source id="geometry_001-mesh-positions">
+          <float_array id="geometry_001-mesh-positions-array" count="126">0 0 -0.5 0.5 0 -0.5 0.4045085 0.2938926 -0.5 0.1545085 0.4755282 -0.5 -0.1545085 0.4755282 -0.5 -0.4045085 0.2938926 -0.5 -0.5 0 -0.5 -0.4045084 -0.2938928 -0.5 -0.1545085 -0.4755282 -0.5 0.1545085 -0.4755282 -0.5 0.4045085 -0.2938926 -0.5 0.5 0 -0.5 0.4045085 0.2938926 -0.5 0.1545085 0.4755282 -0.5 -0.1545085 0.4755282 -0.5 -0.4045085 0.2938926 -0.5 -0.5 0 -0.5 -0.4045084 -0.2938928 -0.5 -0.1545085 -0.4755282 -0.5 0.1545085 -0.4755282 -0.5 0.4045085 -0.2938926 -0.5 0.5 0 0.5 0.4045085 0.2938926 0.5 0.1545085 0.4755282 0.5 -0.1545085 0.4755282 0.5 -0.4045085 0.2938926 0.5 -0.5 0 0.5 -0.4045084 -0.2938928 0.5 -0.1545085 -0.4755282 0.5 0.1545085 -0.4755282 0.5 0.4045085 -0.2938926 0.5 0.5 0 0.5 0.4045085 0.2938926 0.5 0.1545085 0.4755282 0.5 -0.1545085 0.4755282 0.5 -0.4045085 0.2938926 0.5 -0.5 0 0.5 -0.4045084 -0.2938928 0.5 -0.1545085 -0.4755282 0.5 0.1545085 -0.4755282 0.5 0.4045085 -0.2938926 0.5 0 0 0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry_001-mesh-positions-array" count="42" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry_001-mesh-normals">
+          <float_array id="geometry_001-mesh-normals-array" count="81">0 0 -1 0 0 -1 0 0 -1 0.8090122 0.5877919 0 1 -8.1993e-6 0 1 8.17187e-6 0 0.3090092 0.9510591 0 0.8090218 0.5877786 0 -0.3090248 0.951054 0 0.3090247 0.951054 0 -0.8090218 0.5877786 0 -0.3090094 0.9510591 0 -1 -8.34643e-6 0 -0.8090124 0.5877918 0 -0.8090122 -0.587792 0 -1 7.98983e-6 0 -0.3090092 -0.9510591 0 -0.8090217 -0.5877788 0 0.3090248 -0.9510541 0 -0.3090247 -0.9510541 0 0.8090218 -0.5877787 0 0.3090093 -0.9510591 0 0.8090122 -0.5877919 0 0 0 1 0 0 1 0 0 1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#geometry_001-mesh-normals-array" count="27" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry_001-mesh-vertices">
+          <input semantic="POSITION" source="#geometry_001-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_004-material" count="40">
+          <input semantic="VERTEX" source="#geometry_001-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry_001-mesh-normals" offset="1"/>
+          <p>2 0 1 0 0 1 3 0 2 0 0 1 4 0 3 0 0 1 5 0 4 0 0 1 6 2 5 0 0 1 7 2 6 2 0 1 8 0 7 2 0 1 9 0 8 0 0 1 10 0 9 0 0 1 1 0 10 0 0 1 12 3 21 4 11 5 13 6 22 7 12 3 14 8 23 9 13 6 15 10 24 11 14 8 16 12 25 13 15 10 17 14 26 15 16 12 18 16 27 17 17 14 19 18 28 19 18 16 20 20 29 21 19 18 11 5 30 22 20 20 31 23 32 23 41 24 32 23 33 23 41 24 33 23 34 23 41 24 34 23 35 25 41 24 35 25 36 26 41 24 36 26 37 23 41 24 37 23 38 23 41 24 38 23 39 23 41 24 39 23 40 23 41 24 40 23 31 23 41 24 12 3 22 7 21 4 13 6 23 9 22 7 14 8 24 11 23 9 15 10 25 13 24 11 16 12 26 15 25 13 17 14 27 17 26 15 18 16 28 19 27 17 19 18 29 21 28 19 20 20 30 22 29 21 11 5 21 4 30 22</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="geometry-mesh" name="geometry">
+      <mesh>
+        <source id="geometry-mesh-positions">
+          <float_array id="geometry-mesh-positions-array" count="24">0.5 0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 -0.5</float_array>
+          <technique_common>
+            <accessor source="#geometry-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="geometry-mesh-normals">
+          <float_array id="geometry-mesh-normals-array" count="36">0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0 0 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#geometry-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="geometry-mesh-vertices">
+          <input semantic="POSITION" source="#geometry-mesh-positions"/>
+        </vertices>
+        <triangles material="Material_008-material" count="12">
+          <input semantic="VERTEX" source="#geometry-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#geometry-mesh-normals" offset="1"/>
+          <p>1 0 3 0 0 0 5 1 7 1 4 1 6 2 1 2 0 2 7 3 2 3 4 3 3 4 6 4 0 4 2 5 5 5 4 5 1 6 2 6 3 6 5 7 6 7 7 7 6 8 5 8 1 8 7 9 3 9 2 9 3 10 7 10 6 10 2 11 1 11 5 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="Point" name="Point" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 7.5 0 0 0 1</matrix>
+        <instance_light url="#Point-light"/>
+      </node>
+      <node id="wall_right" name="wall_right" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -5 0 0 1 4 0 0 0 1</matrix>
+        <node id="link_004" name="link.004" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="visual_004" name="visual.004" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_009" name="geometry.009" type="NODE">
+              <matrix sid="transform">10 0 0 0 0 1 0 0 0 0 10 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_009-mesh" name="geometry.009">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material_004-material" target="#Material_004-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="wall_left" name="wall_left" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 5 0 0 1 4 0 0 0 1</matrix>
+        <node id="link_005" name="link.005" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="visual_005" name="visual.005" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_010" name="geometry.010" type="NODE">
+              <matrix sid="transform">10 0 0 0 0 1 0 0 0 0 10 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_010-mesh" name="geometry.010">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material_001-material" target="#Material_001-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="wall_back" name="wall_back" type="NODE">
+        <matrix sid="transform">1 0 0 4.5 0 1 0 0 0 0 1 4 0 0 0 1</matrix>
+        <node id="link" name="link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="visual" name="visual" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry" name="geometry" type="NODE">
+              <matrix sid="transform">1 0 0 0 0 10 0 0 0 0 10 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry-mesh" name="geometry">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material_008-material" target="#Material_008-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="sphere" name="sphere" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 1 0 0 1 0.5 0 0 0 1</matrix>
+        <node id="sphere_link" name="sphere_link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="geometry_002" name="geometry.002" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <instance_geometry url="#geometry_002-mesh" name="geometry.002">
+              <bind_material>
+                <technique_common>
+                  <instance_material symbol="Material_003-material" target="#Material_003-material"/>
+                </technique_common>
+              </bind_material>
+            </instance_geometry>
+          </node>
+        </node>
+      </node>
+      <node id="Looks" name="Looks" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+      </node>
+      <node id="floor" name="floor" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 -0.5 0 0 0 1</matrix>
+        <node id="link_002" name="link.002" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="visual_003" name="visual.003" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_008" name="geometry.008" type="NODE">
+              <matrix sid="transform">10 0 0 0 0 10 0 0 0 0 1 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_008-mesh" name="geometry.008">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material-material" target="#Material-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="ellipsoid" name="ellipsoid" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 2.5 0 0 1 0.5 0 0 0 1</matrix>
+        <node id="ellipsoid_link" name="ellipsoid_link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="ellipsoid_visual" name="ellipsoid_visual" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_003" name="geometry.003" type="NODE">
+              <matrix sid="transform">0.2 0 0 0 0 0.3 0 0 0 0 0.5 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_003-mesh" name="geometry.003">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material_002-material" target="#Material_002-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="cylinder" name="cylinder" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -2 0 0 1 0.5 0 0 0 1</matrix>
+        <node id="cylinder_link" name="cylinder_link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="geometry_001" name="geometry.001" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <instance_geometry url="#geometry_001-mesh" name="geometry.001">
+              <bind_material>
+                <technique_common>
+                  <instance_material symbol="Material_004-material" target="#Material_004-material"/>
+                </technique_common>
+              </bind_material>
+            </instance_geometry>
+          </node>
+        </node>
+      </node>
+      <node id="ceiling" name="ceiling" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 8.5 0 0 0 1</matrix>
+        <node id="link_001" name="link.001" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="visual_001" name="visual.001" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_007" name="geometry.007" type="NODE">
+              <matrix sid="transform">10 0 0 0 0 10 0 0 0 0 1 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_007-mesh" name="geometry.007">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material-material" target="#Material-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="capsule" name="capsule" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 -3.5 0 0 1 0.5 0 0 0 1</matrix>
+        <node id="capsule_link" name="capsule_link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+          <node id="geometry_004" name="geometry.004" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <instance_geometry url="#geometry_004-mesh" name="geometry.004">
+              <bind_material>
+                <technique_common>
+                  <instance_material symbol="Material_005-material" target="#Material_005-material"/>
+                </technique_common>
+              </bind_material>
+            </instance_geometry>
+          </node>
+        </node>
+      </node>
+      <node id="camera" name="camera" type="NODE">
+        <matrix sid="transform">1 0 0 -12 0 1 0 0 0 0 1 4 0 0 0 1</matrix>
+        <node id="link_003" name="link.003" type="NODE">
+          <matrix sid="transform">1 0 0 0.05000019 0 1 0 0.05 0 0 1 0.05000019 0 0 0 1</matrix>
+          <node id="camera_001" name="camera.001" type="NODE">
+            <matrix sid="transform">7.54979e-8 7.54979e-8 -1 0 -1 5.69993e-15 -7.54979e-8 0 0 1 7.54979e-8 0 0 0 0 1</matrix>
+            <instance_camera url="#camera_001-camera"/>
+          </node>
+          <node id="visual_002" name="visual.002" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+            <node id="geometry_006" name="geometry.006" type="NODE">
+              <matrix sid="transform">0.1 0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_006-mesh" name="geometry.006"/>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="box" name="box" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 0.4535962 -0.8912073 -0.5 0 0.8912073 0.4535962 6.5 0 0 0 1</matrix>
+        <node id="box_link" name="box_link" type="NODE">
+          <matrix sid="transform">1 0 0 0 0 1 0 -4.47035e-8 0 0 1 5.96046e-8 0 0 0 1</matrix>
+          <node id="box_visual" name="box_visual" type="NODE">
+            <matrix sid="transform">1 0 0 0 0 1 0 -4.47035e-8 0 0 1 5.96046e-8 0 0 0 1</matrix>
+            <node id="geometry_005" name="geometry.005" type="NODE">
+              <matrix sid="transform">1 0 0 0 0 1 0 -4.47035e-8 0 0 1 5.96046e-8 0 0 0 1</matrix>
+              <instance_geometry url="#geometry_005-mesh" name="geometry.005">
+                <bind_material>
+                  <technique_common>
+                    <instance_material symbol="Material_001-material" target="#Material_001-material"/>
+                  </technique_common>
+                </bind_material>
+              </instance_geometry>
+            </node>
+          </node>
+        </node>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="default">
+    <scene>
+      <ambient>1 1 1 1</ambient>
+    </scene>
+    <gui>
+      <plugin filename="MinimalScene" name="3D View">
+        <engine>ogre</engine>
+        <scene>scene</scene>
+        <ambient_light>1 1 1 1</ambient_light>
+        <camera_pose>-6 0 6 0 0.5 0</camera_pose>
+      </plugin>
+      <plugin filename="GzSceneManager" name="Scene Manager"/>
+      <plugin filename="InteractiveViewControl" name="Interactive view control"/>
+    </gui>
+    <model name="test_gradient">
+      <link name="base">
+        <visual name="v1">
+          <geometry>
+            <box>
+              <size>2 2 2</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
+
+
